@@ -15,5 +15,6 @@
 // Ilagay dito ang web app URL mo (nagtatapos sa /exec)
 var APP_URL = 'https://script.google.com/a/macros/greenlightpowerinc.com/s/AKfycbx1JGLGQOc9kNcnb61i3pVBlkit5CRBUR1qc8z41gdYv1YAjVab802lzg43K-a7prY/exec';
 document.getElementById('app').src = APP_URL;
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
 </script>
 </body></html>
